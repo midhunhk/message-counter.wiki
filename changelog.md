@@ -2,6 +2,18 @@ The change log for all the changes implemented are described here.
 
 Version 2.2
 -----------
+**Message Version 2.2.90 (June 2014)**
+ - [FIXED] Service not restarting on App Update
+ - [ADDED] Minor UI Tweaks
+
+**Message Counter 2.2.85 (May 2014)**
+ - [ADDED] Previous cycle stats
+ - [CHANGED] Simplified UI
+
+**Message Counter 2.2.74 (April 2014)**
+ - [ADDED] Notification on reaching sent limit
+ - [ADDED] Non intrusive loading screen
+
 **Message Version 2.2.67 (February 2014)**
  - [FIXED] Planned bug fixes for Sent SMS Count feature
 
