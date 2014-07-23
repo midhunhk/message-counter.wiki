@@ -9,8 +9,10 @@ We use a background service to track whenever you send an SMS. Android kills bac
 
 2. You can make sure that the service is running by going to Settings -> Apps -> Running and check if Message Counter service is running. If it is, your sent messages should be counted correctly.
 
+3. We have only tested this app in a generic list of devices, ROMS and firmwares. If by any chance your specific device does not support any feature required by the app, the sent count may not be displayed correctly.
+
 ##2. Received count is displayed correctly, while sent count is not
-Received count is displayed from the messages database stored in your phone
+Received count is displayed from the messages database stored in your phone, while the sent message counts are calculated by a service which can only count messages that are sent once it is started. See FAQ#1 or send a message and check back to see if it is updated correctly
 
 ##3. Incorrect translations
 If you notice any incorrect translations, kindly report with the correct translations so this can be updated. The developer is not native to the additional languages supported by this application and uses Google Translate for translation purposes. Kindly send an email to [aeapplabs-support at live.in](sendto:aeapplabs-support@live.in)
