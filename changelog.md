@@ -1,5 +1,11 @@
 The change log for all the changes implemented are described here.
 
+Version 2.3
+-----------
+**Message Version 2.3.12 (July 2014)**
+ - [Added] Widgets!
+ - [Added] Added support for Portuguese language
+
 Version 2.2
 -----------
 **Message Version 2.2.90 (June 2014)**
