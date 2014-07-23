@@ -1,0 +1,5 @@
+This page talks about the redesign for the app.
+
+Have a look at the redesign mockup based on the new Material design patterns below.
+
+![Material Design](http://2.bp.blogspot.com/-h72YC8pmJH8/U8s_5wZ7IYI/AAAAAAAAB00/wypL1Y6OPoU/s1600/material-redesign-concepts-02.png)
