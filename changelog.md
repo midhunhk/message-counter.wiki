@@ -3,7 +3,7 @@ The change log for all the changes implemented are described here.
 Version 2.3
 -----------
 **Message Version 2.3.20 (August 2014)**
- - [Fixed] Minor BUg fixes
+ - [Fixed] Minor Bug fixes
 
 **Message Version 2.3.16 (July 2014)**
  - [Fixed] Force Close issues reported on some Xperia and HTC devices
