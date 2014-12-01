@@ -1,9 +1,11 @@
 # Frequently Asked Questions
 
-##1. Sent Message count mismatch
+##1. Sent Message count mismatch / Does not count
 It has been noticed that at times, the sent count is not updated correctly by the app. 
 
-We use a background service to track whenever you send an SMS. Android kills background services and apps when there is a need for memory. This is a known Android feature and SMSes sent during this time before the service was restarted will not be counted.
+We use a background service to track whenever you send an SMS. Android kills background services and apps when there is a need for memory. This is a known Android feature and SMSes sent during this time before the service was restarted will not be counted. 
+
+It has been noted that if you use a **_task killer or memory cleaner_**, the background service may get stopped.
 
 1. First of all make sure that you have enabled the "Count Sent Messages" in the application settings. Once all set, you should see more details in the "Counter" page. At this point, the background service that counts sent messages should be started.
 
