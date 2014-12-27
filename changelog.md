@@ -1,5 +1,16 @@
 The change log for all the changes implemented are described here.
 
+Version 3.0
+-----------
+** Message Counter Version 3.0.32 (December 2014)**
+ - [Removed] Non Contact setting entry from preference screen
+ - [Fixed] Usage of API 16 method causing app crash
+
+** Message Counter Version 3.0.30 (December 2014)**
+ - [Removed] Chart Fragment
+ - [Changed] UI Redesign based on Material Design Principles
+ - [Changed] Message Counter is enabled by default
+
 Version 2.3
 -----------
 **Message Version 2.3.20 (August 2014)**
