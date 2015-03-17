@@ -11,6 +11,13 @@ Version 3.0
  - [Changed] UI Redesign based on Material Design Principles
  - [Changed] Message Counter is enabled by default
 
+**Message Counter Version 3.0.50 (February 2015)**
+  - [Added] Support for Navigation Drawer
+  - [Changed] Bring back Chart Fragment on popular demand
+  - [Fixed] NPE when pressing hardware menu button on LG Devices
+  - [Added] Chart fragment with new color scheme
+  - [Changed] More Material Design updates
+
 Version 2.3
 -----------
 **Message Version 2.3.20 (August 2014)**
