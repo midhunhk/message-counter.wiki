@@ -2,6 +2,11 @@ The change log for all the changes implemented are described here.
 
 Version 3.0
 -----------
+**Message Counter Version 3.0.50 (February 2014)**
+ - [Added] More material design
+ - [Added] Chart Fragment back
+ - [Fixed] Reported bugs for LG Devices
+
 **Message Counter Version 3.0.32 (December 2014)**
  - [Removed] Non Contact setting entry from preference screen
  - [Fixed] Usage of API 16 method causing app crash
