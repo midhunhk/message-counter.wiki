@@ -1,58 +1,62 @@
-The change log for all the changes implemented are described here.
+The changes contained in each public release of Message Counter's are described here. 
+Major versions may have a **code name** and each release will have a **`<major>.<minor>.<revision>`** version numbering. More than one major version can reuse the same or a variant of an existing code name.
+
+Version 3.1 (Talisman)
+-----------
+**Message Counter Version 3.1.0 (August 2015)**
+ - [UPDATED] Support library for more material support
+ - [ADDED] In-App Donations! Donate to the project.
+ - [CHANGED] UI Tweaks and screen reorganizations
 
 Version 3.0 (Talisman)
 -----------
-**Message Counter Version 3.0.50 (February 2014)**
- - [Added] More material design
- - [Added] Chart Fragment back
- - [Fixed] Reported bugs for LG Devices
+**Message Counter Version 3.0.5 (February 2015)**
+ - [ADDED] More material design
+ - [FIXED] Reported bugs for LG Devices
+ - [ADDED] Support for Navigation Drawer
+ - [CHANGED] Bring back Chart Fragment on popular demand
+ - [FIXED] NPE when pressing hardware menu button on LG Devices
+ - [FIXED] Chart fragment with new color scheme
 
-**Message Counter Version 3.0.32 (December 2014)**
- - [Removed] Non Contact setting entry from preference screen
- - [Fixed] Usage of API 16 method causing app crash
+**Message Counter Version 3.0.3 (December 2014)**
+ - [REMOVED] Non Contact setting entry from preference screen
+ - [FIXED] Usage of API 16 method causing app crash
 
-**Message Counter Version 3.0.30 (December 2014)**
- - [Removed] Chart Fragment
- - [Changed] UI Redesign based on Material Design Principles
- - [Changed] Message Counter is enabled by default
-
-**Message Counter Version 3.0.50 (February 2015)**
-  - [Added] Support for Navigation Drawer
-  - [Changed] Bring back Chart Fragment on popular demand
-  - [Fixed] NPE when pressing hardware menu button on LG Devices
-  - [Added] Chart fragment with new color scheme
-  - [Changed] More Material Design updates
+**Message Counter Version 3.0.2 (December 2014)**
+ - [REMOVED] Chart Fragment
+ - [CHANGED] UI Redesign based on Material Design Principles
+ - [CHANGED] Message Counter is enabled by default
 
 Version 2.3 (Silvermoon)
 -----------
-**Message Version 2.3.20 (August 2014)**
- - [Fixed] Minor Bug fixes
+**Message Version 2.3.2 (August 2014)**
+ - [FIXED] Minor Bug fixes
 
-**Message Version 2.3.16 (July 2014)**
- - [Fixed] Force Close issues reported on some Xperia and HTC devices
+**Message Version 2.3.1 (July 2014)**
+ - [FIXED] Force Close issues reported on some Xperia and HTC devices
 
-**Message Version 2.3.12 (July 2014)**
- - [Added] Widgets!
- - [Added] Added support for Portuguese language
+**Message Version 2.3.1 (July 2014)**
+ - [ADDED] Widgets!
+ - [ADDED] Added support for Portuguese language
 
 Version 2.2 (Silversun)
 -----------
-**Message Version 2.2.90 (June 2014)**
+**Message Version 2.2.9 (June 2014)**
  - [FIXED] Service not restarting on App Update
  - [ADDED] Minor UI Tweaks
 
-**Message Counter 2.2.85 (May 2014)**
+**Message Counter 2.2.8 (May 2014)**
  - [ADDED] Previous cycle stats
  - [CHANGED] Simplified UI
 
-**Message Counter 2.2.74 (April 2014)**
+**Message Counter 2.2.7 (April 2014)**
  - [ADDED] Notification on reaching sent limit
  - [ADDED] Non intrusive loading screen
 
-**Message Version 2.2.67 (February 2014)**
+**Message Version 2.2.6 (February 2014)**
  - [FIXED] Planned bug fixes for Sent SMS Count feature
 
-**MessageCounter 2.2.50 [January 2014]**
+**Message Counter 2.2.5 [January 2014]**
  - [CHANGED]	About screen layout
  - [ADDED]		Sent SMS Counter
  - [CHANGED]	Updated App Icon and color scheme to holo blue
