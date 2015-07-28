@@ -1,6 +1,6 @@
 The change log for all the changes implemented are described here.
 
-Version 3.0
+Version 3.0 (Talisman)
 -----------
 **Message Counter Version 3.0.50 (February 2014)**
  - [Added] More material design
@@ -23,7 +23,7 @@ Version 3.0
   - [Added] Chart fragment with new color scheme
   - [Changed] More Material Design updates
 
-Version 2.3
+Version 2.3 (Silvermoon)
 -----------
 **Message Version 2.3.20 (August 2014)**
  - [Fixed] Minor Bug fixes
@@ -35,7 +35,7 @@ Version 2.3
  - [Added] Widgets!
  - [Added] Added support for Portuguese language
 
-Version 2.2
+Version 2.2 (Silversun)
 -----------
 **Message Version 2.2.90 (June 2014)**
  - [FIXED] Service not restarting on App Update
@@ -61,7 +61,7 @@ Version 2.2
  - [ADDED]		Toggle count stat page content when enabled or disabled
  - [FIXED]		-1 messages sent
 
-Version 2.1
+Version 2.1 (Redwing)
 -----------
 **MessageCounter 2.1.20 [December 2013]**
  - [CHANGED]	Supports API 8 and above
@@ -86,7 +86,7 @@ Version 2.1
  - [ADDED]		Preference screen and message from non contact preference
  - [ADDED]		Filter out non contact messages from chart screen
  
-Version 2.0
+Version 2.0 (Q)
 -----------
 **MessageCounter 2.0.57 [May 2013]**
  - [CHANGED]	Min SDK Version is 11, for ViewPager
