@@ -3,10 +3,11 @@ Major versions may have a **code name** and each release will have a **`<major>.
 
 Version 3.1 (Talisman)
 -----------
-**Message Counter Version 3.1.0 (August 2015)**
+**Message Counter Version 3.1.0 (September 2015)**
  - [UPDATED] Support library for more material support
  - [ADDED] In-App Donations! Donate to the project.
  - [CHANGED] UI Tweaks and screen reorganizations
+ - [FIXED] Widget text getting truncated in French Language
 
 Version 3.0 (Talisman)
 -----------
