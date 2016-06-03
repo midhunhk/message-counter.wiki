@@ -1,4 +1,4 @@
-**Intro**
+**Introduction**
 * [[Home]]
 * [[Development]]
 
