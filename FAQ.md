@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+####List of topics in this page
+ 1. Sent Message count mismatch / Does not count
+ 2. Received count is displayed correctly, while sent count is not
+ 3. Incorrect translations
+ 4. Permissions and Privacy Concerns
+
+***
+
 ##1. Sent Message count mismatch / Does not count
 It has been noticed that at times, the sent count is not updated correctly by the app. 
 
