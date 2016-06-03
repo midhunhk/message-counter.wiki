@@ -1,2 +1,1 @@
-## Development
 Development of Message Counter is presently undertaken by a single designer/developer in his free time. The updates and new features are taken up based on his free time. The author can be contacted on twitter [@midhunhk](https://twitter.com/midhunhk) or [aeapplabs-support at live.in](mailto:aeapplabs-support@live.in)
