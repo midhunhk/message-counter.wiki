@@ -1,1 +1,16 @@
-Development of Message Counter is presently undertaken by a single designer/developer in his free time. The updates and new features are taken up based on his free time. The author can be contacted on twitter [@midhunhk](https://twitter.com/midhunhk) or [aeapplabs-support at live.in](mailto:aeapplabs-support@live.in)
+### Development
+Development of Message Counter is presently undertaken by a single designer/developer in his free time. The updates and new features are taken up based on his free time. 
+
+* Project source hosted at [GitHub](https://github.com/midhunhk/message-counter)
+* Wiki for the project (what you are reading now) at [here](https://github.com/midhunhk/message-counter/wiki).
+
+The main contributor can be contacted on twitter [@midhunhk](https://twitter.com/midhunhk) or [aeapplabs-support at live.in](mailto:aeapplabs-support@live.in)
+
+### Contribute
+We are happy to share that you too can contribute to this project. Pull requests are welcome! New features and bugs are listed at [Issues](https://github.com/midhunhk/message-counter/issues) page to be taken up for future development. 
+
+### Reporting Issues
+If you find an issue while using the app, kindly open a new [issue](https://github.com/midhunhk/message-counter/issues). We will provide a fix and update based on the severity of the issue.
+
+### Community & Beta Testing
+You can optionally join the [Google+ Community](https://plus.google.com/communities/110966372903178356479) for updates and beta testing new versions.
