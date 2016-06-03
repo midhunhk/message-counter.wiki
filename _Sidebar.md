@@ -3,7 +3,7 @@
 * [[Development]]
 * [[Changelog]]
 
-**Support**
+**Help & Support**
 * [[FAQ]]
 * [[Privacy Policy]]
 * [[External References]]
