@@ -10,7 +10,8 @@ The Message Counter project uses internal code names for each public release. Th
 |Aug 2014   |2.3   |Silvermoon   |
 |Feb 2014   |3.0   |Talisman   |
 |Sep 2015   |3.1   |Talisman   |
-|Next Version| 3.2 |Unicorn|
+|Jan 2017   |3.2   |Unicorn|
+|Next Version| 3.3 |V|
 
 Trivia: Code naming started with Version 2.2-Silversun. The previous names have been named since then in reverse alphabetical order as per major public release.
 
