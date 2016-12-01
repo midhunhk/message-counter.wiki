@@ -3,6 +3,12 @@ Major versions may have a **code name** and each release will have a **`<major>.
 
 Version 3.1 (Talisman)
 -----------
+**Message Counter Version 3.1.1 (February 2016)**
+ - [ADDED] Messages sent in a week
+ - [UPDATED] Navigation Drawer
+ - [CHANGED] UI Tweaks
+ - [REMOVED] Toolbar overflow menu moved to Navigation Drawer
+
 **Message Counter Version 3.1.0 (September 2015)**
  - [UPDATED] Support library for more material support
  - [ADDED] In-App Donations! Donate to the project.
