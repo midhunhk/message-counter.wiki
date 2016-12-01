@@ -1,6 +1,11 @@
 The changes contained in each public release of Message Counter's are described here. 
 Major versions may have a **code name** and each release will have a **`<major>.<minor>.<revision>`** version numbering. More than one major version can reuse the same or a variant of an existing code name.
 
+Version 3.2 (Unicorn)
+-----------
+**Message Counter Version 3.2.0 (January 2017)**
+ - [CHANGED] Project to Android Studio format
+
 Version 3.1 (Talisman)
 -----------
 **Message Counter Version 3.1.1 (February 2016)**
