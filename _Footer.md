@@ -1,0 +1,1 @@
+(C) 2016 Midhun Harikumar | [FAQ](https://github.com/midhunhk/message-counter/wiki/FAQ) | [Privacy Policy](https://github.com/midhunhk/message-counter/wiki/Privacy-Policy)
