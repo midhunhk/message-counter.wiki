@@ -102,7 +102,7 @@ Version 2.1 (Redwing)
  - [ADDED]   Preference screen and message from non contact preference
  - [ADDED]   Filter out non contact messages from chart screen
  
-Version 2.0 (Q)
+Version 2.0 (Quantum)
 -----------
 **Message Counter 2.0.57 [May 2013]**
  - [CHANGED] Min SDK Version is 11, for ViewPager
@@ -162,7 +162,7 @@ Version 2.0 (Q)
  - [ADDED]   Support for Spanish language 
  - [ADDED]   Share icon in actionbar
 
-Version 1.2
+Version 1.2 (Phantom)
 -----------
 **Message Counter 1.2.20 [Jan 2013]**
  - [FIXED]   Null pointer caused by null contactId
@@ -199,7 +199,7 @@ Version 1.2
  - [ADDED]   Inbox as well as all message count
  - [CHANGED] Sorted the list in the chart based on the count
 
-Version 1.1
+Version 1.1 (Octave)
 -----------
 **Message Counter 1.1.1 [Jan 2013]**
  - [ADDED]   Initial Code Setup
