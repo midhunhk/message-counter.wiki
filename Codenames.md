@@ -1,17 +1,21 @@
 The Message Counter project uses internal code names for each public release. There are no hard and fast rules that are followed when naming a release version. The following attempts to list out the Versions and Code names as of now.
 
 |Date   |Version | Codename  |
-|---|---|---|
-|Jan 2013   |1.1   |Octave  |
-|Feb 2013   |1.2   |Phantom   |
-|May 2013   |2.0   |Quantum   |
-|Dec 2013   |2.1   |Redwing   |
-|Jun 2014   |2.2   |Silversun   |
-|Aug 2014   |2.3   |Silvermoon   |
-|Feb 2014   |3.0   |Talisman   |
-|Sep 2015   |3.1   |Talisman   |
-|Jan 2017   |3.2   |Unicorn|
-|Next Version| 3.3 |V|
+|-------|--------|-----------|
+|Jan 2013   |1.1   |Orthrus|
+|Feb 2013   |1.2   |Pegasus|
+|May 2013   |2.0   |Qiqirn|
+|Dec 2013   |2.1   |Reindeer|
+|Jun 2014   |2.2   |Silversun|
+|Aug 2014   |2.3   |Silvermoon|
+|Feb 2014   |3.0   |Talisman|
+|Sep 2015   |3.1   |Talisman|
+|May 2017   |3.2   |Unicorn|
+|Next Version| 3.3 |Valkyrie|
+|||Wyvern|
+|||Xing Tiang|
+|||Yeti|
+|||Zaratan|
 
 Trivia: Code naming started with Version 2.2-Silversun. The previous names have been named since then in reverse alphabetical order as per major public release.
 
