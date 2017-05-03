@@ -5,6 +5,7 @@ Version 3.2 (Unicorn)
 -----------
 **Message Counter Version 3.2.0 (January 2017)**
  - [CHANGED] Project to Android Studio format
+ - [ADDED] Experimental feature to count messages sent when background service is offline
 
 Version 3.1 (Talisman)
 -----------
@@ -77,7 +78,7 @@ Version 2.2 (Silversun)
  - [ADDED]   Toggle count stat page content when enabled or disabled
  - [FIXED]   -1 messages sent
 
-Version 2.1 (Redwing)
+Version 2.1 (Reindeer)
 -----------
 **Message Counter 2.1.30 [December 2013]**
  - [ADDED]   Preference screen and message from non contact preference
@@ -102,7 +103,7 @@ Version 2.1 (Redwing)
  - [CHANGED] About page moved as a fragment from menu
  - [OPTIMIZED] Operations
  
-Version 2.0 (Quantum)
+Version 2.0 (Qiqirn)
 -----------
 **Message Counter 2.0.102 [November 2013]**
  - [ADDED]   Support for Spanish language 
@@ -162,7 +163,7 @@ Version 2.0 (Quantum)
  - [CHANGED] Added Progress Dialog in MainActivity 
  - [ADDED]   Added Apache Licence, Version 2.0
 
-Version 1.2 (Phantom)
+Version 1.2 (Pegasus)
 -----------
 **Message Counter 1.2.58 [Feb 2013]**
  - [ADDED]   QuickContactBadge instead of Contact Image
@@ -199,7 +200,7 @@ Version 1.2 (Phantom)
  - [FIXED]   Null pointer caused by null contactId
  - [CHANGED] Reverted to using BaseAdapter as base class for the list
 
-Version 1.1 (Octave)
+Version 1.1 (Orthrus)
 -----------
 **Message Counter 1.1.1 [Jan 2013]**
  - [ADDED]   Initial Code Setup
