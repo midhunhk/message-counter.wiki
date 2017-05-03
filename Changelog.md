@@ -3,7 +3,7 @@ Major versions may have a **code name** and each release will have a **`<major>.
 
 Version 3.2 (Unicorn)
 -----------
-**Message Counter Version 3.2.0 (January 2017)**
+**Message Counter Version 3.2.0 (May 2017)**
  - [CHANGED] Project to Android Studio format
  - [ADDED] Experimental feature to count messages sent when background service is offline
 
