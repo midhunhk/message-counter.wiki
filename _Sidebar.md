@@ -5,7 +5,7 @@
 **Information**
 * [[Changelog]]
 * [[Codenames]]
-* [[SMS-Database]]
+* [[SMS Database]]
 
 **Help & Support**
 * [[FAQ]]
