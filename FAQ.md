@@ -1,10 +1,10 @@
 # Frequently Asked Questions
 
 #### List of topics in this page
- 1. Sent Message count mismatch / Does not count
- 2. Received count is displayed correctly, while sent count is not
- 3. Incorrect translations
- 4. Permissions and Privacy Concerns
+ 1. [Sent Message count mismatch / Does not count](https://github.com/midhunhk/message-counter/wiki/FAQ#1-sent-message-count-mismatch--does-not-count)
+ 2. [Received count is displayed correctly, while sent count is not](https://github.com/midhunhk/message-counter/wiki/FAQ#2-received-count-is-displayed-correctly-while-sent-count-is-not)
+ 3. [Incorrect translations](https://github.com/midhunhk/message-counter/wiki/FAQ#3-incorrect-translations)
+ 4. [Permissions and Privacy Concerns](https://github.com/midhunhk/message-counter/wiki/FAQ#4-permissions-and-privacy-concerns)
 
 ***
 
