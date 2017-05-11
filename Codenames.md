@@ -11,8 +11,8 @@ The Message Counter project uses internal code names for each public release. Th
 |Feb 2015   |3.0   |Talisman|
 |Feb 2016   |3.1   |Talisman|
 |May 2017   |3.2   |Unicorn|
-|Next Version| 3.3 |Valkyrie|
-|||Wyvern|
+|Jul 2017   |3.3   |Valkyrie|
+|Sep 2017   |3.4   |Wyvern|
 |||Xing Tiang|
 |||Yeti|
 |||Zaratan|
