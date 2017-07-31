@@ -13,7 +13,7 @@ The Message Counter project uses internal code names for each public release. Th
 |May 2017   |3.2   |Unicorn|
 |Jul 2017   |3.3   |Valkyrie|
 |Sep 2017   |3.4   |Wyvern|
-|||Xing Tiang|
+|||Xingtian|
 |||Yeti|
 |||Zaratan|
 
