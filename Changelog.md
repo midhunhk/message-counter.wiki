@@ -1,15 +1,28 @@
 The changes contained in each public release of Message Counter's are described here. 
 Major versions may have a **code name** and each release will have a **`<major>.<minor>.<revision>`** version numbering. More than one major version can reuse the same or a variant of an existing code name.
 
-Version 3.3 (Valkyrie)
------------
+# Change log by Releases
+1. [Version 1.1 (Orthrus)](#version-11-orthrus)
+2. [Version 1.2 (Pegasus)](#version-12-pegasus)
+3. [Version 2.0 (Qiqirn)](#version-20-qiqirn)
+4. [Version 2.1 (Reindeer)](#version-21-reindeer)
+5. [Version 2.2 (Silversun)](#version-22-silversun)
+6. [Version 2.3 (Silvermoon)](#version-23-silvermoon)
+7. [Version 3.0 (Talisman)](#version-30-talisman)
+8. [Version 3.1 (Talisman)](#version-31-talisman)
+9. [Version 3.2 (Unicorn)](#version-32-unicorn)
+10. [Version 3.3 (Valkyrie)](#version-33-valkyrie)
+
+# Change logs
+
+## Version 3.3 (Valkyrie)
+
 **Message Counter Version 3.3.0 (Oct 2017)**
  - [ADDED] Bottom Navigation View
  - [CHANGED] App Navigation
  - [ADDED] Ignore List for Sent messages
 
-Version 3.2 (Unicorn)
------------
+## Version 3.2 (Unicorn)
 **Message Counter Version 3.2.1 (Aug 2017)**
  - [ADDED] Support for counting Multi part Messages properly
  - [ADDED] Language Support - German
@@ -19,8 +32,7 @@ Version 3.2 (Unicorn)
  - [CHANGED] Project to Android Studio format
  - [ADDED] Experimental feature to count messages sent when background service is offline
 
-Version 3.1 (Talisman)
------------
+## Version 3.1 (Talisman)
 **Message Counter Version 3.1.1 (February 2016)**
  - [ADDED] Messages sent in a week
  - [UPDATED] Navigation Drawer
@@ -33,8 +45,7 @@ Version 3.1 (Talisman)
  - [CHANGED] UI Tweaks and screen reorganizations
  - [FIXED] Widget text getting truncated in French Language
 
-Version 3.0 (Talisman)
------------
+## Version 3.0 (Talisman)
 **Message Counter Version 3.0.5 (February 2015)**
  - [ADDED] More material design
  - [FIXED] Reported bugs for LG Devices
@@ -52,8 +63,7 @@ Version 3.0 (Talisman)
  - [CHANGED] UI Redesign based on Material Design Principles
  - [CHANGED] Message Counter is enabled by default
 
-Version 2.3 (Silvermoon)
------------
+## Version 2.3 (Silvermoon)
 **Message Counter Version 2.3.2 (August 2014)**
  - [FIXED] Minor Bug fixes
 
@@ -64,8 +74,7 @@ Version 2.3 (Silvermoon)
  - [ADDED] Widgets!
  - [ADDED] Added support for Portuguese language
 
-Version 2.2 (Silversun)
------------
+## Version 2.2 (Silversun)
 **Message Counter Version 2.2.9 (June 2014)**
  - [FIXED]    Service not restarting on App Update
  - [ADDED]    Minor UI Tweaks
@@ -90,8 +99,7 @@ Version 2.2 (Silversun)
  - [ADDED]   Toggle count stat page content when enabled or disabled
  - [FIXED]   -1 messages sent
 
-Version 2.1 (Reindeer)
------------
+## Version 2.1 (Reindeer)
 **Message Counter 2.1.30 [December 2013]**
  - [ADDED]   Preference screen and message from non contact preference
  - [ADDED]   Filter out non contact messages from chart screen
@@ -115,8 +123,7 @@ Version 2.1 (Reindeer)
  - [CHANGED] About page moved as a fragment from menu
  - [OPTIMIZED] Operations
  
-Version 2.0 (Qiqirn)
------------
+## Version 2.0 (Qiqirn)
 **Message Counter 2.0.102 [November 2013]**
  - [ADDED]   Support for Spanish language 
  - [ADDED]   Share icon in actionbar
@@ -175,8 +182,7 @@ Version 2.0 (Qiqirn)
  - [CHANGED] Added Progress Dialog in MainActivity 
  - [ADDED]   Added Apache Licence, Version 2.0
 
-Version 1.2 (Pegasus)
------------
+## Version 1.2 (Pegasus)
 **Message Counter 1.2.58 [Feb 2013]**
  - [ADDED]   QuickContactBadge instead of Contact Image
  - [ADDED]   MaxRowsCount for Chart
@@ -212,8 +218,7 @@ Version 1.2 (Pegasus)
  - [FIXED]   Null pointer caused by null contactId
  - [CHANGED] Reverted to using BaseAdapter as base class for the list
 
-Version 1.1 (Orthrus)
------------
+## Version 1.1 (Orthrus)
 **Message Counter 1.1.1 [Jan 2013]**
  - [ADDED]   Initial Code Setup
  - [CHANGED] Fetch the number of messages in inbox
