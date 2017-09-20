@@ -1,6 +1,13 @@
 The changes contained in each public release of Message Counter's are described here. 
 Major versions may have a **code name** and each release will have a **`<major>.<minor>.<revision>`** version numbering. More than one major version can reuse the same or a variant of an existing code name.
 
+Version 3.3 (Valkyrie)
+-----------
+**Message Counter Version 3.3.0 (Oct 2017)**
+ - [ADDED] Bottom Navigation View
+ - [CHANGED] App Navigation
+ - [ADDED] Ignore List for Sent messages
+
 Version 3.2 (Unicorn)
 -----------
 **Message Counter Version 3.2.1 (Aug 2017)**
