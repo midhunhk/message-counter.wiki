@@ -9,14 +9,21 @@ The Message Counter project uses internal code names for each public release. Th
 |Jun 2014   |2.2   |Silversun|
 |Aug 2014   |2.3   |Silvermoon|
 |Feb 2015   |3.0   |Talisman|
-|Feb 2016   |3.1   |Talisman|
-|May 2017   |3.2   |Unicorn|
-|Oct 2017   |3.3   |Valkyrie|
+|Feb 2016   |3.1   |[Talisman](#talisman)|
+|May 2017   |3.2   |[Unicorn](#unicorn)|
+|Oct 2017   |3.3   |[Valkyrie](#valkyrie)|
 |Dec 2017   |3.4   |Wyvern|
 |||Xingtian|
 |||Yeti|
 |||Zaratan|
 
-Trivia: Code naming started with Version 2.2-Silversun. The previous names have been named since then in reverse alphabetical order as per major public release.
+**Meanings**
 
-The [changelog](https://github.com/midhunhk/message-counter/wiki/Changelog) lists major and minor release versions and the changes included in them
+## Talisman
+an object, typically an inscribed ring or stone, that is thought to have magic powers and to bring good luck.
+
+## Unicorn
+a mythical animal typically represented as a horse with a single straight horn projecting from its forehead.
+
+## Valkyrie
+each of Odin's twelve handmaidens who conducted the slain warriors of their choice from the battlefield to Valhalla.
