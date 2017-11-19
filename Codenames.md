@@ -9,7 +9,7 @@ The Message Counter project uses internal code names for each public release. Th
 |Dec 2013   |2.1   |Reindeer|
 |Jun 2014   |2.2   |Silversun|
 |Aug 2014   |2.3   |Silvermoon|
-|Feb 2015   |3.0   |Talisman|
+|Feb 2015   |3.0   |[Talisman](#talisman)|
 |Feb 2016   |3.1   |[Talisman](#talisman)|
 |May 2017   |3.2   |[Unicorn](#unicorn)|
 |Nov 2017   |3.3   |[Valkyrie](#valkyrie)|
