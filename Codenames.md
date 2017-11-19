@@ -1,3 +1,4 @@
+# Version Condenames
 The Message Counter project uses internal code names for each public release. There are no hard and fast rules that are followed when naming a release version. The following attempts to list out the Versions and Code names as of now.
 
 |Date   |Version | Codename  |
@@ -11,13 +12,13 @@ The Message Counter project uses internal code names for each public release. Th
 |Feb 2015   |3.0   |Talisman|
 |Feb 2016   |3.1   |[Talisman](#talisman)|
 |May 2017   |3.2   |[Unicorn](#unicorn)|
-|Oct 2017   |3.3   |[Valkyrie](#valkyrie)|
+|Nov 2017   |3.3   |[Valkyrie](#valkyrie)|
 |Dec 2017   |3.4   |Wyvern|
 |||Xingtian|
 |||Yeti|
 |||Zaratan|
 
-**Meanings**
+# Meanings
 
 ## Talisman
 an object, typically an inscribed ring or stone, that is thought to have magic powers and to bring good luck.
