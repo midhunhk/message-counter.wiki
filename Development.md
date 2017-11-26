@@ -16,3 +16,6 @@ If you find an issue while using the app, kindly open a new [issue](https://gith
 
 ### Community & Beta Testing
 You can optionally join the [Google+ Community](https://plus.google.com/communities/110966372903178356479) for updates and beta testing new versions.
+
+### Changes in Releases
+- Valkyrie - 63 commits in 65 files
