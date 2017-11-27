@@ -3,9 +3,9 @@ The Message Counter project uses internal code names for each public release. Th
 
 |Date   |Version | Codename  |
 |-------|--------|-----------|
-|Jan 2013   |1.1   |Orthrus|
-|Feb 2013   |1.2   |Pegasus|
-|May 2013   |2.0   |Qiqirn|
+|Jan 2013   |1.1   |[Orthrus](#orthrus)|
+|Feb 2013   |1.2   |[Pegasus](#pegasus)|
+|May 2013   |2.0   |[Qiqirn](#qiqirn)|
 |Dec 2013   |2.1   |Reindeer|
 |Jun 2014   |2.2   |Silversun|
 |Aug 2014   |2.3   |Silvermoon|
@@ -13,18 +13,30 @@ The Message Counter project uses internal code names for each public release. Th
 |Feb 2016   |3.1   |[Talisman](#talisman)|
 |May 2017   |3.2   |[Unicorn](#unicorn)|
 |Nov 2017   |3.3   |[Valkyrie](#valkyrie)|
-|Dec 2017   |3.4   |Wyvern|
+|Feb 2018   |3.4   |[Wyvern](#wyvern)|
 |||Xingtian|
 |||Yeti|
 |||Zaratan|
 
 # Meanings
 
+## Orthrus
+In Greek mythology, Orthrus or Orthus was, according to the mythographer Apollodorus, a two-headed dog who guarded Geryon's cattle
+
+## Pegasus
+Pegasus is one of the best known creatures in Greek mythology. He is a winged divine stallion usually depicted as pure white in color. 
+
+## Qiqirn
+In Inuit mythology, Qiqirn is a large, bald dog spirit that terrifies the Inuit people. It is a frightening beast, but also skittish and foolish.
+
 ## Talisman
-an object, typically an inscribed ring or stone, that is thought to have magic powers and to bring good luck.
+An object, typically an inscribed ring or stone, that is thought to have magic powers and to bring good luck.
 
 ## Unicorn
-a mythical animal typically represented as a horse with a single straight horn projecting from its forehead.
+A mythical animal typically represented as a horse with a single straight horn projecting from its forehead.
 
 ## Valkyrie
-each of Odin's twelve handmaidens who conducted the slain warriors of their choice from the battlefield to Valhalla.
+Each of Odin's twelve handmaidens who conducted the slain warriors of their choice from the battlefield to Valhalla.
+
+## Wyvern
+Is a legendary creature with a dragon's head and wings, a reptilian body, two legs, and a tail often ending in a diamond- or arrow-shaped tip.
