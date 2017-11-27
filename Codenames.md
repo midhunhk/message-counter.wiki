@@ -14,9 +14,9 @@ The Message Counter project uses internal code names for each public release. Th
 |May 2017   |3.2   |[Unicorn](#unicorn)|
 |Nov 2017   |3.3   |[Valkyrie](#valkyrie)|
 |Feb 2018   |3.4   |[Wyvern](#wyvern)|
-|||Xingtian|
-|||Yeti|
-|||Zaratan|
+|||[Xingtian](#xingtian)|
+|||[Yeti](#yeti)|
+|||[Zaratan](#zaratan)|
 
 # Meanings
 
@@ -39,4 +39,13 @@ A mythical animal typically represented as a horse with a single straight horn p
 Each of Odin's twelve handmaidens who conducted the slain warriors of their choice from the battlefield to Valhalla.
 
 ## Wyvern
-Is a legendary creature with a dragon's head and wings, a reptilian body, two legs, and a tail often ending in a diamond- or arrow-shaped tip.
+Wyvern is a legendary creature with a dragon's head and wings, a reptilian body, two legs, and a tail often ending in a diamond- or arrow-shaped tip.
+
+## Xingtian
+Xingtian is a Chinese deity who fights against the Supreme Divinity, not giving up even after the event of his decapitation.
+
+## Yeti
+In the folklore of Nepal, the Yeti or Abominable Snowman is an ape-like entity, taller than an average human, that is said to inhabit the Himalayan region of Nepal, Bhutan, and Tibet.
+
+## Zaratan
+The Zaratan is a grandiose sea turtle found in literature and folk lore. Zaratans are notable for their long-life span and impossible size
