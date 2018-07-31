@@ -1,6 +1,8 @@
-The following run time permissions are required by the app
+The following run time permissions are required by the app to function.
 
  - Access Contacts
  - Access SMS
 
-These are required by the app to function. 
+The following permission is used to start the background application if opted in
+
+ - Run at Startup
