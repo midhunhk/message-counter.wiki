@@ -12,8 +12,15 @@ Major versions may have a **code name** and each release will have a **`<major>.
 8. [Version 3.1 (Talisman)](#version-31-talisman)
 9. [Version 3.2 (Unicorn)](#version-32-unicorn)
 10. [Version 3.3 (Valkyrie)](#version-33-valkyrie)
+11. [Version 4.0 (Wyvern)](#version-40-wyvern)
 
 # Change logs
+
+## Version 4.0 (Wyvern)
+
+**Message Counter Version 4.0.0 (Aug 2017)**
+ - [CHANGED] Completely rewritten and redesigned
+ - [CHANGED] New Architecture
 
 ## Version 3.3 (Valkyrie)
 
