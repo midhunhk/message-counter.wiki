@@ -21,6 +21,7 @@ Major versions may have a **code name** and each release will have a **`<major>.
 **Message Counter Version 4.0.0 (Aug 2017)**
  - [CHANGED] Completely rewritten and redesigned
  - [CHANGED] New Architecture
+ - [ADDED] Run time permissions
 
 ## Version 3.3 (Valkyrie)
 
