@@ -11,4 +11,5 @@
 **Help & Support**
 * [[FAQ]]
 * [[Privacy Policy]]
+* [[Permissions]]
 * [[External References]]
