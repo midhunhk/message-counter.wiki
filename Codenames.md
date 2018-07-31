@@ -13,7 +13,7 @@ The Message Counter project uses internal code names for each public release. Th
 |Feb 2016   |3.1   |[Talisman](#talisman)|
 |May 2017   |3.2   |[Unicorn](#unicorn)|
 |Nov 2017   |3.3   |[Valkyrie](#valkyrie)|
-|TBD 2018   |4.0   |[Wyvern](#wyvern)|
+|Aug 2018   |4.0   |[Wyvern](#wyvern)|
 |TBD 2019   |4.1   |[Xingtian](#xingtian)|
 |||[Yeti](#yeti)|
 |||[Zaratan](#zaratan)|
