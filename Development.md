@@ -11,6 +11,8 @@ The main contributor can be contacted on twitter [@midhunhk](https://twitter.com
 ### Contribute
 We are happy to share that you too can contribute to this project. Pull requests are welcome! New features and bugs are listed at [Issues](https://github.com/midhunhk/message-counter/issues) page to be taken up for future development. 
 
+Take a look at the [Good First Issues](https://github.com/midhunhk/message-counter/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), and see if you can contribute to the project.
+
 ### Reporting Issues
 If you find an issue while using the app, kindly open a new [issue](https://github.com/midhunhk/message-counter/issues). We will provide a fix and update based on the severity of the issue.
 
