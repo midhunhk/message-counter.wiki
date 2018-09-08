@@ -11,3 +11,6 @@ A complete rewrite of the application was done in around 2 weeks time. Kotlin an
 
 #### New Architecture for Counting
 An experimental feature for counting offline messages was added in v3. This concept was used to reduce the dependency on background service to keep track of message counts in this version. A background service is provided as an option to keep track of messages. Notifications for crossing the message limits are triggered via the background service.
+
+#### Volume of Change
+ - Wyvern RC 03 (Version 4.0.0): 220 Commits with changes to 280 files
