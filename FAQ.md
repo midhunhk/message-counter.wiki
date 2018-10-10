@@ -1,9 +1,10 @@
 # Frequently Asked Questions
 
 #### List of topics in this page
-  1. [Incorrect translations](https://github.com/midhunhk/message-counter/wiki/FAQ#3-incorrect-translations)
-  2. [Permissions and Privacy Concerns](https://github.com/midhunhk/message-counter/wiki/FAQ#4-permissions-and-privacy-concerns)
-  3. [For Version 3.3 and below](https://github.com/midhunhk/message-counter/wiki/FAQ#for-version-33-and-below)  
+  1. [Incorrect translations](https://github.com/midhunhk/message-counter/wiki/FAQ#1-incorrect-translations)
+  2. [Permissions and Privacy Concerns](https://github.com/midhunhk/message-counter/wiki/FAQ#2-permissions-and-privacy-concerns)
+  3. [Counter not working after updating to Version 4](https://github.com/midhunhk/message-counter/wiki/FAQ/_edit#3-counter-not-working-after-updating-to-version-4)
+  4. [For Version 3.3 and below](https://github.com/midhunhk/message-counter/wiki/FAQ#for-version-33-and-below)  
     1. [Sent Message count mismatch / Does not count](https://github.com/midhunhk/message-counter/wiki/FAQ#1-sent-message-count-mismatch--does-not-count)  
     2. [Received count is displayed correctly, while sent count is not](https://github.com/midhunhk/message-counter/wiki/FAQ#2-received-count-is-displayed-correctly-while-sent-count-is-not)
 
@@ -18,9 +19,12 @@ Your privacy is very important to us. We do not use collect or use any personal 
 * Messaging - To count the number of messages you have received
 * Run At Startup - If you have enabled the "count sent messages" feature, the app will run a background service or Task to keep track of the sent messages count
 
-We do not request the Internet permission, so there is no communication from the app to the outside world.
+We do not request the Internet permission, so there is no communication from the app to the outside world. [See Privacy Policy](https://github.com/midhunhk/message-counter/wiki/Privacy-Policy)
 
-[Privacy Policy](https://www.google.com/url?q=http://bit.ly/14rEIKa&sa=D&usg=AFQjCNGL0h4lmW0zxJJXVUvGpbC42_j-xQ)
+### 3. Counter not working after updating to version 4
+Some users have reported that Message Counter is not working after they update to Version 4 from a previous version.
+Since the entire app has been re-architected, you can try restarting your device or reinstall the app to see if 
+your issues are solved.
 
 ## For Version 3.3 and below
 With Version 4.0, the app has been completely rewritten and updated for improved performance and solving issues.
