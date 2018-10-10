@@ -19,27 +19,37 @@ More than one major version can reuse the same or a variant of an existing code 
 
 ## Version 4.0 (Wyvern)
 
+**Message Counter Version 4.0.2 (Oct 2017)**
+ - [FIXED] JobService scheduling issues [#55](https://github.com/midhunhk/message-counter/issues/55)
+ - [CHANGED] Consume In-App Purchases [#57](https://github.com/midhunhk/message-counter/issues/57)
+ - [CHANGED] Use new In-App products [#57](https://github.com/midhunhk/message-counter/issues/57)
+
+**Message Counter Version 4.0.1 (Sep 2017)**
+ - [CHANGED] Prevent multiple indexing at same time
+ - [CHANGED] Set LaunchMode for MainActivity
+ - [FIXED] Handle IllegalStateException when setting Fragment
+
 **Message Counter Version 4.0.0 (Aug 2017)**
- - [CHANGED] Completely rewritten and redesigned
- - [CHANGED] New Architecture
- - [ADDED] Run time permissions
+ - [CHANGED] Completely rewritten and redesigned [#43](https://github.com/midhunhk/message-counter/issues/43)
+ - [CHANGED] New Architecture [#43](https://github.com/midhunhk/message-counter/issues/43)
+ - [ADDED] Run time permissions [#43](https://github.com/midhunhk/message-counter/issues/43)
 
 ## Version 3.3 (Valkyrie)
 
 **Message Counter Version 3.3.0 (Oct 2017)**
- - [ADDED] Bottom Navigation View
+ - [ADDED] Bottom Navigation View [#25](https://github.com/midhunhk/message-counter/issues/25)
  - [CHANGED] App Navigation
  - [ADDED] Ignore List for Sent messages
 
 ## Version 3.2 (Unicorn)
 **Message Counter Version 3.2.1 (Aug 2017)**
- - [ADDED] Support for counting Multi part Messages properly
- - [ADDED] Language Support - German
+ - [ADDED] Support for counting Multi part Messages properly [#24](https://github.com/midhunhk/message-counter/issues/24)
+ - [ADDED] Language Support - German [#15](https://github.com/midhunhk/message-counter/issues/15)
  - [FIXED] Toolbar theme issue on Preferences
 
 **Message Counter Version 3.2.0 (May 2017)**
  - [CHANGED] Project to Android Studio format
- - [ADDED] Experimental feature to count messages sent when background service is offline
+ - [ADDED] Experimental feature to count messages sent when background service is offline [#16](https://github.com/midhunhk/message-counter/issues/16)
 
 ## Version 3.1 (Talisman)
 **Message Counter Version 3.1.1 (February 2016)**
@@ -81,7 +91,7 @@ More than one major version can reuse the same or a variant of an existing code 
 
 **Message Counter Version 2.3.1 (July 2014)**
  - [ADDED] Widgets!
- - [ADDED] Added support for Portuguese language
+ - [ADDED] Added support for Portuguese language [#21](https://github.com/midhunhk/message-counter/issues/21)
 
 ## Version 2.2 (Silversun)
 **Message Counter Version 2.2.9 (June 2014)**
