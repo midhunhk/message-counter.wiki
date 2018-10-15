@@ -49,3 +49,19 @@ In the folklore of Nepal, the Yeti or Abominable Snowman is an ape-like entity, 
 
 ## Zaratan
 The Zaratan is a grandiose sea turtle found in literature and folk lore. Zaratans are notable for their long-life span and impossible size
+
+### More Mythical Creatures
+[Apsara](https://en.wikipedia.org/wiki/Apsara)
+[Basilisk](https://en.wikipedia.org/wiki/Basilisk)
+[Centaur](https://en.wikipedia.org/wiki/Centaur)
+[Dahu](https://en.wikipedia.org/wiki/Dahu)
+[Elf](https://en.wikipedia.org/wiki/Elf)
+[Faun](https://en.wikipedia.org/wiki/Faun)
+[Griffin](https://en.wikipedia.org/wiki/Griffin)
+[Huma](https://en.wikipedia.org/wiki/Huma_(mythology))
+[Iara](https://en.wikipedia.org/wiki/Iara_(mythology))
+[Jackalope](https://en.wikipedia.org/wiki/Jackalope)
+[Kraken](https://en.wikipedia.org/wiki/Kraken)
+[Lynx](https://en.wikipedia.org/wiki/Lynx_(mythology))
+[Minotaur](https://en.wikipedia.org/wiki/Minotaur)
+[Ningyo](https://en.wikipedia.org/wiki/Ningyo)
