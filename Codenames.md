@@ -1,5 +1,6 @@
 # Version Condenames
-The Message Counter project uses internal code names for each public release. There are no hard and fast rules that are followed when naming a release version. The following attempts to list out the Versions and Code names as of now.
+The Message Counter project uses internal code names for each public release.   
+While there was initially no theme for the code names, it now follows names of **Mythical Creatures** or creatures from folk lore.
 
 |Date   |Version | Codename  |
 |-------|--------|-----------|
