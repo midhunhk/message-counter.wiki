@@ -73,7 +73,7 @@ Below is a list of more mythical creatures that can be used as future codenames.
 [Namazu](https://en.wikipedia.org/wiki/Namazu_(Japanese_mythology))  
 [Odradek](https://en.wikipedia.org/wiki/Odradek)  
 [Peryton](https://en.wikipedia.org/wiki/Peryton)  
-[Rukh](https://en.wikipedia.org/wiki/Roc_(mythology))
+[Rukh](https://en.wikipedia.org/wiki/Roc_(mythology))  
 [Sphynx](https://en.wikipedia.org/wiki/Sphinx)
 
 [Book of Imaginary Beings](https://en.wikipedia.org/wiki/Book_of_Imaginary_Beings)
