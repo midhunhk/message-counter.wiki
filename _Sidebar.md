@@ -10,6 +10,7 @@
 
 **Help & Support**
 * [[FAQ]]
+* [[Alternate Sources]]
 * [[Privacy Policy]]
 * [[Permissions]]
 * [[External References]]
