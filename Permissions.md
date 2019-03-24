@@ -31,3 +31,7 @@ Although we filled in the personal form stating that accessing SMS is a Core fea
 Alternatives explored were to 
  - Stop the development and support of the app  
  - Distribute via other distribution channels since this restriction is only for Google Play
+
+### Further Reading
+ - https://support.google.com/googleplay/android-developer/answer/9047303
+ - https://proandroiddev.com/no-more-sms-call-log-permissions-now-what-9b8226de7827
