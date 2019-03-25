@@ -19,7 +19,11 @@ While there was initially no theme for the code names, it now follows names of *
 |||[Yeti](#yeti)|
 |||[Zaratan](#zaratan)|
 
-# Meanings
+***
+
+## Silver
+<img src="https://github.com/midhunhk/artwork/blob/master/MessageCounter/exp/app-icon/app_icon_v3.png" alt="silver" height="80px" align="left"/> 
+Silversun and Silvermoon were code names for Versions 2.2 and 2.3 before a consistent code naming scheme was finalized. Silversun is a random made out name which was followed with Silvermoon and later we moved to following the Alphabetized scheme of things.
 
 ## Orthrus
 In <b>Greek mythology</b>, Orthrus or Orthus was, according to the mythographer Apollodorus, a two-headed dog who guarded Geryon's cattle
@@ -31,6 +35,7 @@ Pegasus is one of the best known creatures in <b>Greek mythology</b>. He is a wi
 In <b>Inuit mythology</b>, Qiqirn is a large, bald dog spirit that terrifies the Inuit people. It is a frightening beast, but also skittish and foolish.
 
 ## Talisman
+<img src="https://github.com/midhunhk/artwork/blob/master/MessageCounter/exp/app-icon/app_icon_v4_5.png" alt="talisman" height="80px" align="left"/> 
 An object, typically an inscribed ring or stone, that is thought to have magic powers and to bring good luck.
 
 ## Unicorn
@@ -55,6 +60,8 @@ In the <b>folklore of Nepal</b>, the Yeti or Abominable Snowman is an ape-like e
 ## Zaratan
 The Zaratan is a grandiose sea turtle found in literature and folk lore. Zaratans are notable for their long-life span and impossible size. Zaratan shells are easily mistaken for small islands, similar to the whale-like Fastitocalon. The Zaratan is catalogued in Jorge Luis Borges's El Libro de Los Seres Imaginarios.
 
+***
+
 ### More Mythical Creatures
 Below is a list of more mythical creatures that can be used as future codenames.
 
@@ -76,5 +83,7 @@ Below is a list of more mythical creatures that can be used as future codenames.
 [Peryton](https://en.wikipedia.org/wiki/Peryton)  
 [Rukh](https://en.wikipedia.org/wiki/Roc_(mythology))  
 [Sphynx](https://en.wikipedia.org/wiki/Sphinx)
+[Talos](https://en.wikipedia.org/wiki/Talos)
 
+**References**
 [Book of Imaginary Beings](https://en.wikipedia.org/wiki/Book_of_Imaginary_Beings)
