@@ -42,10 +42,11 @@ A mythical animal typically represented as a horse with a single straight horn p
 According to <b>Norse mythology</b>, a valkyrie is one of a host of female figures who choose those who may die in battle and those who may live. Selecting among half of those who die in battle, the valkyries bring their chosen to the afterlife hall of the slain, <b>Valhalla</b>, ruled over by the god <b>Odin</b>.
 
 ## Wyvern
-<img src="https://github.com/midhunhk/artwork/blob/master/MessageCounter/exp/app-icon/condnamed/icon_wyvern_debug.png" alt="wyvern" height="80px" align="left"/>
+<img src="https://github.com/midhunhk/artwork/blob/master/MessageCounter/exp/app-icon/codenamed/icon_wyvern_debug.png" alt="wyvern" height="80px" align="left"/>
 A Wyvern is a legendary creature with a dragon's head and wings, a reptilian body, two legs, and a tail often ending in a diamond- or arrow-shaped tip. A sea-dwelling variant dubbed the sea-wyvern has a fish tail in place of a barbed dragon's tail. The wyvern in heraldry and folklore is rarely fire-breathing like the four-legged dragon. 
 
 ## Xingtian
+<img src="https://github.com/midhunhk/artwork/blob/master/MessageCounter/exp/app-icon/codenamed/icon_xingtian_debug.png" alt="xingtian" height="80px" align="left"/>
 Xingtian is a <b>Chinese deity</b> who fights against the Supreme Divinity, not giving up even after the event of his decapitation. Losing the fight for supremacy, he was beheaded and his head buried in Changyang Mountain. Nevertheless, headless, with a shield in one hand and a battle axe in the other, he continues the fight.
 
 ## Yeti
