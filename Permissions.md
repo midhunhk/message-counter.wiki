@@ -28,7 +28,7 @@ Exceptional uses listed by Google includes Caller ID, spam detection and blockin
 Although we filled in the personal form stating that accessing SMS is a Core feature of the app, this was not approved since it is not part of the exceptional scenarios they have listed.
 
 ### Alternatives Explored
-Alternatives explored were to 
+The alternatives explored were: 
  - Stop the development and support of the app  
  - Distribute via other distribution channels since this restriction is only for Google Play
 
