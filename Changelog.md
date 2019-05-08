@@ -14,22 +14,28 @@ More than one major version can reuse the same or a variant of an existing code 
 9. [Version 3.2 (Unicorn)](#version-32-unicorn)
 10. [Version 3.3 (Valkyrie)](#version-33-valkyrie)
 11. [Version 4.0 (Wyvern)](#version-40-wyvern)
+12. [Version 4.1 (Xingtian)](#version-41-xingtian)
 
 # Change logs
 
+## Version 4.1 (Xingtian)
+**Message Counter Version 4.1.0 (Mar 2019)**
+ - [REMOVED] 'READ_SMS' permission removed for compliance with Google Play Policies
+ - [CHANGED] Created a new app with all features for Alternate App Stores[#61](https://github.com/midhunhk/message-counter/issues/61)
+
 ## Version 4.0 (Wyvern)
 
-**Message Counter Version 4.0.2 (Oct 2017)**
+**Message Counter Version 4.0.2 (Oct 2018)**
  - [FIXED] JobService scheduling issues [#55](https://github.com/midhunhk/message-counter/issues/55)
  - [CHANGED] Consume In-App Purchases [#57](https://github.com/midhunhk/message-counter/issues/57)
  - [CHANGED] Use new In-App products [#57](https://github.com/midhunhk/message-counter/issues/57)
 
-**Message Counter Version 4.0.1 (Sep 2017)**
+**Message Counter Version 4.0.1 (Sep 2018)**
  - [CHANGED] Prevent multiple indexing at same time
  - [CHANGED] Set LaunchMode for MainActivity
  - [FIXED] Handle IllegalStateException when setting Fragment
 
-**Message Counter Version 4.0.0 (Aug 2017)**
+**Message Counter Version 4.0.0 (Aug 2018)**
  - [CHANGED] Completely rewritten and redesigned [#43](https://github.com/midhunhk/message-counter/issues/43)
  - [CHANGED] New Architecture [#43](https://github.com/midhunhk/message-counter/issues/43)
  - [ADDED] Run time permissions [#43](https://github.com/midhunhk/message-counter/issues/43)
