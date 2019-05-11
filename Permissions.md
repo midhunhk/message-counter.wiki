@@ -9,6 +9,12 @@ The following permission is used to start the background application if opted in
 
  - Run at Startup
 
+### Additional Permissions
+As part of integration with Firebase Analytics, the following permissions are required
+
+ - Access network State
+ - Internet
+
 ## Google Play Policies
 Thank you for continuing to use "Message Counter". Unfortunately in-order to comply with the latest Google Play Policies, we had to remove the core functionality of the app which is distributed via Google Play Store. 
 
