@@ -1,1 +1,1 @@
-(C) 2018 Midhun Harikumar | [FAQ](https://github.com/midhunhk/message-counter/wiki/FAQ) | [Privacy Policy](https://github.com/midhunhk/message-counter/wiki/Privacy-Policy)
+(C) 2019 ae app labs | [FAQ](https://github.com/midhunhk/message-counter/wiki/FAQ) | [Privacy Policy](https://github.com/midhunhk/message-counter/wiki/Privacy-Policy)
