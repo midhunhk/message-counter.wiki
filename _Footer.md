@@ -1,1 +1,1 @@
-(C) 2019 ae app labs | [FAQ](https://github.com/midhunhk/message-counter/wiki/FAQ) | [Privacy Policy](https://github.com/midhunhk/message-counter/wiki/Privacy-Policy)
+&copy; 2019 ae app labs | [FAQ](https://github.com/midhunhk/message-counter/wiki/FAQ) | [Privacy Policy](https://github.com/midhunhk/message-counter/wiki/Privacy-Policy)
