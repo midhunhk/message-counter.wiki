@@ -16,7 +16,7 @@
 ### 1.1 Unable to find app on Google Play
 As of 19th March 2019, the app is no longer available on Google Play as it has been removed due to Google not revoking the `READ_SMS` permission which is essential for the app to work. As a workaround, we are trying to distribute the app via alternate distribution channels.
 
-> **Edit[08-May-2019]** A version of the MessageCounter that does not have the core functionality, but directs users to alternate sources is now available on the Google Play Store.
+> **Edit[08-May-2019]** A version of the MessageCounter app without the core functionality, but directs users to alternate sources is now available on the Google Play Store.
 
 ### 1.2 Incorrect translations
 If you notice any incorrect translations, kindly report with the correct translations so this can be updated. The developer is not native to the additional languages supported by this application and uses Google Translate for translation purposes. Kindly send an email to [aeapplabs-support at live.in](sendto:aeapplabs-support@live.in)
