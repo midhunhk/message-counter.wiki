@@ -43,7 +43,7 @@ An object, typically an inscribed ring or stone, that is thought to have magic p
 A mythical animal typically represented as a horse with a single straight horn projecting from its forehead. In European folklore, the unicorn is often depicted as a white horse-like or goat-like animal with a long horn and cloven hooves. In the Middle Ages and Renaissance, it was commonly described as an extremely wild woodland creature, a symbol of purity and grace, which could be captured only by a virgin.
 
 ## Valkyrie
-<img src="https://github.com/midhunhk/artwork/blob/master/MessageCounter/exp/other/icon_valkyrie.png" alt="valkyrie" height="80px" align="left"/>
+<img src="https://raw.githubusercontent.com/midhunhk/artwork/master/MessageCounter/exp/app-icon/codenamed/icon_valkyrie.png" alt="valkyrie" height="80px" align="left"/>
 According to <b>Norse mythology</b>, a valkyrie is one of a host of female figures who choose those who may die in battle and those who may live. Selecting among half of those who die in battle, the valkyries bring their chosen to the afterlife hall of the slain, <b>Valhalla</b>, ruled over by the god <b>Odin</b>.
 
 ## Wyvern
