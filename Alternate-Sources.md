@@ -7,3 +7,4 @@ The latest version of "Message Counter" is available from the below Alternate So
 | Samsung App Store | Latest | [Link](http://apps.samsung.com/appquery/appDetail.as?appId=com.ae.apps.messagecounter)  |  
 | Direct APK Download | Latest | [Link](https://github.com/midhunhk/message-counter/releases) |
 
+
