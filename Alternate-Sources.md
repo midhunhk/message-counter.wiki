@@ -2,9 +2,11 @@ Due to the [Google Play Policy restrictions](https://github.com/midhunhk/message
 
 The latest version of "Message Counter" is available from the below Alternate Sources:
 
-| Location | Version | |
+| Location | Version | Link|
 | ---- | ----- | ----- |
-| Samsung App Store | Latest | [Link](http://apps.samsung.com/appquery/appDetail.as?appId=com.ae.apps.messagecounter)  |  
-| Direct APK Download | Latest | [Link](https://github.com/midhunhk/message-counter/releases) |
+| Github Releases | 4.1.1 (Always Latest) | [Link](https://github.com/midhunhk/message-counter/releases) |
+| Samsung App Store | 4.1.1 | [Link](http://apps.samsung.com/appquery/appDetail.as?appId=com.ae.apps.messagecounter)  |  
+| Amazon AppStore | 4.1.0 | [Link](https://www.amazon.com/dp/B07PYJ11C3/ref=sr_1_1?keywords=message+counter+-+sms+counter&qid=1553200743&s=gateway&sr=8-1)  |  
+
 
 
