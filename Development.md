@@ -6,7 +6,7 @@ Development of Message Counter is presently undertaken by a single designer/deve
 * Development dashboard is [here](https://github.com/midhunhk/message-counter/projects/1)
 * Project milestones are [here](https://github.com/midhunhk/message-counter/milestones)
 
-The main contributor can be contacted on twitter [@midhunhk](https://twitter.com/midhunhk) or [aeapplabs-support at live.in](mailto:aeapplabs-support@live.in)
+The main contributor can be contacted on twitter via [@midhunhk](https://twitter.com/midhunhk) or [@aeapps](https://twitter.com/AEApps) or [aeapplabs-support at live.in](mailto:aeapplabs-support@live.in)
 
 ### Contribute
 We are happy to share that you too can contribute to this project. Pull requests are welcome! New features and bugs are listed at [Issues](https://github.com/midhunhk/message-counter/issues) page to be taken up for future development. 
