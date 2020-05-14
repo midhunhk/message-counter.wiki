@@ -21,3 +21,9 @@ You can optionally join the [Google+ Community](https://plus.google.com/communit
 
 ### Changes Volumes by Releases
 - Valkyrie - 63 commits in 65 files
+
+### Translations
+Translations to other locales is done with the help of:
+http://midhunhk.github.io/apps/translation-helper/#/
+
+with additional languages specified as: es,de,fr,pt
