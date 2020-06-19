@@ -16,7 +16,7 @@ While there was initially no theme for the code names, it now follows names of *
 |Nov 2017   |3.3   |[Valkyrie](#valkyrie)|
 |Sep 2018   |4.0   |[Wyvern](#wyvern)|
 |Mar 2019   |4.1   |[Xingtian](#xingtian)|
-|||[Yeti](#yeti)|
+|TBD|4.2|[Yeti](#yeti)|
 |||[Zaratan](#zaratan)|
 
 ***
