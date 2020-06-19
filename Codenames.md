@@ -55,6 +55,7 @@ A Wyvern is a legendary creature with a dragon's head and wings, a reptilian bod
 Xingtian is a <b>Chinese deity</b> who fights against the Supreme Divinity, not giving up even after the event of his decapitation. Losing the fight for supremacy, he was beheaded and his head buried in Changyang Mountain. Nevertheless, headless, with a shield in one hand and a battle axe in the other, he continues the fight.
 
 ## Yeti
+<img src="https://raw.githubusercontent.com/midhunhk/artwork/master/MessageCounter/exp/app-icon/codenamed/yeti_variant_transparant.png" alt="yeti" height="80px" align="left"/>
 In the <b>folklore of Nepal</b>, the Yeti or Abominable Snowman is an ape-like entity, taller than an average human, that is said to inhabit the Himalayan region of Nepal, Bhutan, and Tibet. The names Yeti and Meh-Teh are commonly used by the people indigenous to the region, and are part of their history and mythology. Stories of the Yeti first emerged as a facet of Western popular culture in the 19th century. The scientific community has generally regarded the Yeti as a legend, given the lack of evidence of its existence.
 
 ## Zaratan
