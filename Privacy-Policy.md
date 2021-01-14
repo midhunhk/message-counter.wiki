@@ -11,3 +11,7 @@ As of version 4.1.1, we have integrated Firebase Analytics with the app to monit
 If you have any questions or concerns, please submit a comment or send an email to aeapplabs-support at live.in.
 
 > _The privacy policy for this app was last updated on 11 May 2019._
+
+--
+
+https://ae-app-labs.github.io/privacy-policy/message-counter/
