@@ -24,7 +24,7 @@ While there was initially no theme for the code names, it now follows names of *
 
 ## Silver
 <img src="https://github.com/midhunhk/artwork/blob/master/apps/MessageCounter/exports/app-icon/app_icon_v3.png" alt="silver" height="80px" align="left"/> 
-Silversun and Silvermoon were code names for Versions 2.2 and 2.3 before a consistent code naming scheme was finalized. Silversun is a random made out name which was followed with Silvermoon and later we moved to following the Alphabetized scheme of things.
+Silversun and Silvermoon were code names for Versions 2.2 and 2.3 before a consistent code naming scheme was finalized. Silversun is a random name which was followed with Silvermoon and later we moved to following an alphabetized order, assigning names to the previous releases too.
 
 ## Orthrus
 In <b>Greek mythology</b>, Orthrus or Orthus was, according to the mythographer Apollodorus, a two-headed dog who guarded Geryon's cattle
