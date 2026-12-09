@@ -18,7 +18,8 @@ While there was initially no theme for the code names, it now follows names of *
 |Mar 2019   |4.1   |[Xingtian](#xingtian)|
 |Unreleased|4.2|[Yeti](#yeti)|
 |Aug 2023   |5.0|[Yeti](#yeti)|
-|||[Zaratan](#zaratan)|
+|Jul 2024   |5.1|[Yeti](#yeti)|
+|Dec 2026   |6.0|[Zaratan](#zaratan)|
 
 ***
 
