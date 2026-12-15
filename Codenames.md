@@ -41,7 +41,7 @@ Silversun and Silvermoon were code names for Versions 2.2 and 2.3 before a consi
 An object, typically an inscribed ring or stone, that is thought to have magic powers and to bring good luck.
 
 ## Unicorn
-<img src="https://github.com/midhunhk/message-counter/blob/gh-pages/resources/v3/icon_unicorn.png" alt="unicorn" height="80px" align="left"/> 
+<img src="https://raw.githubusercontent.com/midhunhk/message-counter/master/docs/resources/v3/icon_unicorn.png" alt="unicorn" height="80px" align="left"/> 
 A mythical animal typically represented as a horse with a single straight horn projecting from its forehead. In European folklore, the unicorn is often depicted as a white horse-like or goat-like animal with a long horn and cloven hooves. In the Middle Ages and Renaissance, it was commonly described as an extremely wild woodland creature, a symbol of purity and grace, which could be captured only by a virgin.
 
 ## Valkyrie
