@@ -1,3 +1,5 @@
+> **Aktualisierung Dezember 2026:** Version 6.0 ist wieder die vollständige App und wird über [GitHub Releases](https://github.com/midhunhk/message-counter/releases/latest) verteilt. Der Eintrag bei Google Play wurde zurückgezogen. Siehe die [englische Seite](Permissions) für den aktuellen Stand.
+
 Ab März 2019, Google Play schränkt die [Verwendung der SMS-oder-Anruf-Log Berechtigungsgruppen]
 Im Einklang mit diesen Richtlinien mussten wir entfernen die Kern-Funktionalität der app, die verteilt über den Google Play Store.
 

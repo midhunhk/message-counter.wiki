@@ -1,3 +1,5 @@
+> **Atualização de dezembro de 2026:** a versão 6.0 volta a ser o app completo e é distribuída pelo [GitHub Releases](https://github.com/midhunhk/message-counter/releases/latest). A página no Google Play foi removida. Veja a [página em inglês](Permissions) para a situação atual.
+
 Eficaz de Março de 2019, o Google Play restringe o [Uso de SMS ou de Registo de Chamadas grupos de permissão](https://support.google.com/googleplay/android-developer/answer/9047303).
 No intuito de cumprir com estas políticas, tivemos que remover a funcionalidade principal do aplicativo, que é distribuído através do Google Play Store.
 

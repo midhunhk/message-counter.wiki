@@ -1,4 +1,4 @@
-<img alt="promotional image" src="https://github.com/midhunhk/message-counter/blob/gh-pages/resources/v4/promo_wyvern.png"/>
+<img alt="promotional image" src="https://raw.githubusercontent.com/midhunhk/message-counter/master/docs/resources/v4/promo_wyvern.png"/>
 
 For Version 4, the entire app has been rewritten and re-architect ed. It is now written in Kotlin and Android Architecture Components using the Model View ViewModel (MVVM) Framework.
 

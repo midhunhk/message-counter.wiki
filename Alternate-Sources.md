@@ -1,17 +1,17 @@
-**English**: In order to comply with the current [Google Play Policy restrictions](https://github.com/midhunhk/message-counter/wiki/Permissions#google-play-policies), the core functionality to access the SMS database had to be removed so as to keep this app on the Play Store. Please install the previous version from any of the below links which has the feature to count messages.
+## Download Message Counter
 
-**Espanol**: Con el fin de cumplir con la actual [Google Play Políticas](https://github.com/midhunhk/message-counter/wiki/Permissions#google-play-policies), el núcleo de la funcionalidad para acceder a la base de datos de SMS tuvo que ser retirado con el fin de mantener esta aplicación en la Play Store. Por favor, instale la versión anterior de cualquiera de los links de abajo, que tiene la característica de contar los mensajes.
+**[GitHub Releases](https://github.com/midhunhk/message-counter/releases/latest) is the only official place to download Message Counter.** Please don't download it from any other site.
 
-**Deutche**: Im Hinblick auf die Einhaltung der aktuellen [Google-Play-Richtlinien](https://github.com/midhunhk/message-counter/wiki/Permissions#google-play-policies), die die wichtigsten Funktionen zum Zugriff auf die SMS-Datenbank entfernt werden, so halten Sie diese app im Play Store. Bitte installieren Sie die Vorherige version aus einem der unten links, die hat die Funktion zum zählen von Nachrichten.
+Message Counter 6.0 is the full app, counting the SMS you send. It is not on Google Play: Play only lets default SMS, phone and assistant apps read SMS history, so the Play listing was unpublished in December 2026. See [Permissions](Permissions#google-play-policies) for the background.
 
-**French**: Afin de se conformer à l'actuel [Google Play Politiques](https://github.com/midhunhk/message-counter/wiki/Permissions#google-play-policies), les fonctionnalités de base pour accéder à la base de données SMS a dû être retiré afin de garder cette application sur le Play Store. S'il vous plaît installer la version précédente à partir des liens ci-dessous qui a la particularité de compter les messages.
+| Source | Version | Notes |
+|---|---|---|
+| [GitHub Releases](https://github.com/midhunhk/message-counter/releases/latest) | 6.0.0 | The APK file, with its SHA-256 checksum and signing certificate fingerprint in the release notes |
+| [Obtainium](https://obtainium.imranr.dev/) | latest | Installs from GitHub Releases and keeps the app up to date. Add `https://github.com/midhunhk/message-counter` |
 
-**Portuguese**: A fim de cumprir com o atual [Google Play Políticas](https://github.com/midhunhk/message-counter/wiki/Permissions#google-play-policies), o núcleo de funcionalidades para acesso a banco de dados do SMS tiveram de ser removidos, de modo a manter este aplicativo na Play Store. Por favor, instale a versão anterior a partir de qualquer um dos links abaixo que tem o recurso de contagem de mensagens.
+Install steps, with what Android will ask: [midhunhk.com/message-counter](https://midhunhk.com/message-counter/#install)
 
-| Location              | Version | Link |
-|-	                |-	  |-	 |	
-| Github Releases 	| 4.1.2   |  [Link](https://github.com/midhunhk/message-counter/releases)	|  	
-| Samsung App Store 	| 4.1.1   |  [Link](http://apps.samsung.com/appquery/appDetail.as?appId=com.ae.apps.messagecounter)	|  	
-| Amazon AppStore 	| 4.1.0   |  [Link](https://www.amazon.com/dp/B07PYJ11C3/ref=sr_1_1?keywords=message+counter+-+sms+counter&qid=1553200743&s=gateway&sr=8-1)	|  	
-| UptoDown              | 4.1.0   |   [Link](https://message-counter-sms-counter.en.uptodown.com/android)    |
+**Coming from the Google Play version?** If Android says the app can't be installed over the existing one, uninstall the Play version first. That deletes its counts and ignore list.
 
+### Old listings
+Earlier versions (4.1.x, from 2019) were also listed on the Samsung Galaxy Store, the Amazon Appstore and Uptodown. Those listings are no longer updated, the Amazon Appstore for Android has closed, and Uptodown was never an official source. Please use GitHub instead.
