@@ -23,10 +23,6 @@ While there was initially no theme for the code names, it now follows names of *
 
 ***
 
-## Silver
-<img src="https://github.com/midhunhk/artwork/blob/master/apps/MessageCounter/exports/app-icon/app_icon_v3.png" alt="silver" height="80px" align="left"/> 
-Silversun and Silvermoon were code names for Versions 2.2 and 2.3 before a consistent code naming scheme was finalized. Silversun is a random name which was followed with Silvermoon and later we moved to following an alphabetized order, assigning names to the previous releases too.
-
 ## Orthrus
 In <b>Greek mythology</b>, Orthrus or Orthus was, according to the mythographer Apollodorus, a two-headed dog who guarded Geryon's cattle
 
@@ -35,6 +31,10 @@ Pegasus is one of the best known creatures in <b>Greek mythology</b>. He is a wi
 
 ## Qiqirn
 In <b>Inuit mythology</b>, Qiqirn is a large, bald dog spirit that terrifies the Inuit people. It is a frightening beast, but also skittish and foolish.
+
+## Silversun and Silvermoon
+<img src="https://github.com/midhunhk/artwork/blob/master/apps/MessageCounter/exports/app-icon/app_icon_v3.png" alt="silver" height="80px" align="left"/> 
+Silversun and Silvermoon were code names for Versions 2.2 and 2.3 before a consistent code naming scheme was finalized. Silversun is a random name which was followed with Silvermoon and later we moved to following an alphabetized order, assigning names to the previous releases too.
 
 ## Talisman
 <img src="https://github.com/midhunhk/artwork/blob/master/apps/MessageCounter/exports/app-icon/app_icon_v4_5.png" alt="talisman" height="80px" align="left"/> 
